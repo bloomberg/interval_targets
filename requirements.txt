@@ -42,7 +42,7 @@ sympy==1.14.0
     # via torch
 threadpoolctl==3.6.0
     # via scikit-learn
-torch==2.7.0
+torch==2.8.0
     # via -r requirements.in
 tqdm==4.67.1
     # via -r requirements.in
